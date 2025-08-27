@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url(philip-oroni-5q4zsTaVN4I-unsplash.jpg) no-repeat center center/cover;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#container {
+  background-color: rgba(255, 192, 203, 0.15); /* soft pink transparent overlay */
+  padding: 3rem 2rem;
+  border-radius: 25px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(255, 182, 193, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+#count {
+  font-size: 5rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  color: #ffe3ec; /* blush white-pink */
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+/* Girly button colors */
+.btnincrement {
+  background-color: #ff9aa2; /* soft rose pink */
+}
+.btnincrement:hover {
+  background-color: #ff7f8c;
+}
+
+.btndecrement {
+  background-color: #b5ead7; /* pastel mint (not greeny) */
+  color: #444;
+}
+.btndecrement:hover {
+  background-color: #9ae0c3;
+}
+
+.btnreset {
+  background-color: #c7ceea; /* light lavender blue */
+}
+.btnreset:hover {
+  background-color: #b0b7e0;
+}
